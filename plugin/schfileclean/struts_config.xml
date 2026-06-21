@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<!DOCTYPE struts-config PUBLIC
+        "-//Apache Software Foundation//DTD Struts Configuration 1.3//EN"
+        "http://struts.apache.org/dtds/struts-config_1_3.dtd">
+
+<struts-config>
+
+    <form-beans>
+      <form-bean name="sfc010Form" type="jp.groupsession.v2.sfc.sfc010.Sfc010Form" />
+    </form-beans>
+
+    <global-exceptions>
+    </global-exceptions>
+
+    <global-forwards type="org.apache.struts.action.ActionForward">
+        <forward name="ktool" path="/schfileclean/sfc010.do" />
+    </global-forwards>
+
+    <action-mappings>
+       <action
+            name="sfc010Form"
+            path="/schfileclean/sfc010"
+            scope="request"
+            input="/WEB-INF/plugin/schfileclean/jsp/sfc010.jsp"
+            validate="false"
+            type="jp.groupsession.v2.sfc.sfc010.Sfc010Action">
+            <forward name="success" path="/WEB-INF/plugin/schfileclean/jsp/sfc010.jsp" />
+       </action>
+    </action-mappings>
+
+</struts-config>

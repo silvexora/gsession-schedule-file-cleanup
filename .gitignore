@@ -1,0 +1,41 @@
+# Build outputs
+/build/
+/out/
+/target/
+
+# Java build artifacts
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs and runtime dumps
+*.log
+hs_err_pid*
+replay_pid*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local deployment/package outputs
+/dist/
+/release/
+/deploy/
+
+# Local DB snapshots for investigation
+*.h2.db
+*.lock.db
+*.trace.db

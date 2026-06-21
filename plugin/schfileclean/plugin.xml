@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<plugin>
+
+  <id>schfclean</id>
+  <short-id>sfc</short-id>
+
+  <name>スケジュール添付削除</name>
+  <name-eng>Schedule File Cleanup</name-eng>
+
+  <description>
+スケジュール本体は残したまま、一定期間を過ぎたスケジュール添付ファイルだけを確認後に削除します。
+  </description>
+
+  <adminsetting-info>
+    <view>true</view>
+    <url>../schfileclean/sfc010.do</url>
+    <icon>../schfileclean/images/menu_icon.png</icon>
+    <iconClassic>../schfileclean/images/menu_icon.gif</iconClassic>
+  </adminsetting-info>
+
+  <log-info>
+    <output>true</output>
+  </log-info>
+
+</plugin>
